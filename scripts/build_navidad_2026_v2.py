@@ -181,7 +181,7 @@ def huespedes(lang):
             online_txt="¿No ven bien este correo?", online_link="Ábranlo en el navegador", online=online,
             alt="La presa de San Blas entre paredes de ignimbrita, bajo una estrella dorada",
             kicker="Navidad 2026 &nbsp;&#10022;&nbsp; Felices fiestas",
-            h1="Feliz Navidad desde el barranco de San Blas",
+            h1="Feliz Navidad desde San Blas Reserva Ambiental",
             saludo="Estimados huéspedes y visitantes:",
             intro=["Todo el equipo de San Blas Reserva Ambiental les desea una feliz Navidad y un 2027 lleno de buenos paseos.",
                    f'Nuestro regalo: el <a href="{escape(catalogo)}" style="color:#2f6d9b;font-weight:bold;">catálogo de especies</a> de la Reserva. 82 plantas y animales, con su nombre canario. Funciona en el móvil, también sin conexión.'],
@@ -209,7 +209,7 @@ def huespedes(lang):
         texto = f"""¿No ven bien este correo? Ábranlo en el navegador:
 {online}
 
-FELIZ NAVIDAD DESDE EL BARRANCO DE SAN BLAS
+FELIZ NAVIDAD DESDE SAN BLAS RESERVA AMBIENTAL
 
 Estimados huéspedes y visitantes:
 
@@ -247,7 +247,7 @@ Si no quieren recibir más correos nuestros, respondan con el asunto BAJA.
             online_txt="Can't see this email properly?", online_link="Open it in your browser", online=online,
             alt="The San Blas dam between ignimbrite walls, under a golden star",
             kicker="Christmas 2026 &nbsp;&#10022;&nbsp; Season's greetings",
-            h1="Merry Christmas from the San Blas ravine",
+            h1="Merry Christmas from San Blas Reserva Ambiental",
             saludo="Dear guests and visitors,",
             intro=["Everyone at San Blas Reserva Ambiental wishes you a merry Christmas and a 2027 full of good walks.",
                    f'Our gift to you: the Reserve\'s <a href="{escape(catalogo)}" style="color:#2f6d9b;font-weight:bold;">species catalogue</a>. 82 plants and animals, with their Canarian names. It works on your phone, even offline.'],
@@ -275,7 +275,7 @@ Si no quieren recibir más correos nuestros, respondan con el asunto BAJA.
         texto = f"""Can't see this email properly? Open it in your browser:
 {online}
 
-MERRY CHRISTMAS FROM THE SAN BLAS RAVINE
+MERRY CHRISTMAS FROM SAN BLAS RESERVA AMBIENTAL
 
 Dear guests and visitors,
 
@@ -333,7 +333,7 @@ def profesorado():
         online_txt="¿No ven bien este correo?", online_link="Ábranlo en el navegador", online=online,
         alt="La presa de San Blas entre paredes de ignimbrita, bajo una estrella dorada",
         kicker="Navidad 2026 &nbsp;&#10022;&nbsp; Felices fiestas",
-        h1="Feliz Navidad desde el barranco de San Blas",
+        h1="Feliz Navidad desde San Blas Reserva Ambiental",
         saludo="Estimada comunidad educativa:",
         intro=["Todo el equipo de San Blas Reserva Ambiental les desea una feliz Navidad y un 2027 lleno de buenas preguntas.",
                "Gracias a los 43 grupos escolares y a los más de 2.300 alumnos y alumnas que eligieron San Blas el curso pasado para aprender fuera del aula."],
@@ -368,7 +368,7 @@ def profesorado():
     t["texto"] = f"""¿No ven bien este correo? Ábranlo en el navegador:
 {online}
 
-FELIZ NAVIDAD DESDE EL BARRANCO DE SAN BLAS
+FELIZ NAVIDAD DESDE SAN BLAS RESERVA AMBIENTAL
 
 Estimada comunidad educativa:
 
