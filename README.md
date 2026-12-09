@@ -17,6 +17,20 @@ Los HTML sirven para revisar y reutilizar el contenido. Los EML son borradores m
 
 Cada correo presenta brevemente las dos modalidades y destaca el descuento para huéspedes, dejando los precios en la web; incluye una ficha visual enlazada a la web y enlaces a los ocho idiomas. Los horarios, las condiciones y el formulario están en la ficha web. Al cierre, cinco estrellas enlazan a [FastReview](https://app.fastreview.pro/home/A5q3G8kVo1eM6Zr); son un enlace, no un selector de puntuación.
 
+## Correos para el profesorado
+
+Correo de Navidad 2026 para centros educativos y profesorado, en **`profesorado/correo/`**. Hay dos propuestas para elegir:
+
+| Versión | Vista HTML | Texto alternativo | Borrador para correo |
+| --- | --- | --- | --- |
+| Institucional (cabecera con la presa, aula y territorio, visitas 2027) | [navidad-2026.html](profesorado/correo/navidad-2026.html) | [.txt](profesorado/correo/navidad-2026.txt) | [.eml](profesorado/correo/navidad-2026.eml) |
+| Primera versión (cabecera con un cardón dibujado) | [navidad-2026-primera-version.html](profesorado/correo/navidad-2026-primera-version.html) | [.txt](profesorado/correo/navidad-2026-primera-version.txt) | [.eml](profesorado/correo/navidad-2026-primera-version.eml) |
+
+- Imágenes propias del correo en `assets/img/navidad-2026/`; el logo es `assets/img/logo-blanco.png`. Las imágenes de los materiales (portadas, foto del cardón) se cargan desde https://sanblasreservaambiental.org/materiales/.
+- La versión institucional se genera con `python scripts/build_navidad_2026.py` (Python 3 sin dependencias). La primera versión es estática.
+- La baja es respondiendo «BAJA». La primera versión enlaza en el pie `materiales/privacidad.html`, que solo existe cuando se fusiona el PR #30 de materiales.
+- Igual que los del hotel: los `.eml` llevan `X-Unsent: 1` y no tienen destinatarios. Generar o publicar no envía nada.
+
 ## Páginas web
 
 Dominio: **https://emailing.sanblasreservaambiental.org**.
@@ -34,6 +48,7 @@ Dominio: **https://emailing.sanblasreservaambiental.org**.
 | `/hotel/it/` | Italiano |
 | `/hotel/pl/` | Polaco |
 | `/hotel/correo/es.html` y `/hotel/correo/en.html` | Vistas de los dos correos |
+| `/profesorado/correo/navidad-2026.html` y `navidad-2026-primera-version.html` | Vistas del correo de Navidad 2026 para el profesorado |
 
 Los índices de `/mailing/`, `/mailing/emails/` y `/hotel/correo/` también están vacíos. Las rutas anteriores `mailing/emails/intern_email_2.0_{idioma}.html` y `mailing/emails/correo-huespedes-{es,en}.{html,txt,eml}` se conservan por compatibilidad con enlaces compartidos. Para nuevos usos, utilizar las rutas de `hotel/`. Se conservan también el correo escolar y `intern_email_1.0.html` como histórico.
 
