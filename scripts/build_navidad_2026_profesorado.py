@@ -1,6 +1,6 @@
 # Genera el correo de Navidad 2026 para el profesorado (versión institucional):
 # profesorado/correo/navidad-2026.{html,txt,eml}. Ejecutar desde la raíz:
-#   python scripts/build_navidad_2026.py
+#   python scripts/build_navidad_2026_profesorado.py
 import sys, os
 from urllib.parse import quote
 from email.message import EmailMessage

@@ -27,7 +27,7 @@ Correo de Navidad 2026 para centros educativos y profesorado, en **`profesorado/
 | Primera versión (cabecera con un cardón dibujado) | [navidad-2026-primera-version.html](profesorado/correo/navidad-2026-primera-version.html) | [.txt](profesorado/correo/navidad-2026-primera-version.txt) | [.eml](profesorado/correo/navidad-2026-primera-version.eml) |
 
 - Imágenes propias del correo en `assets/img/navidad-2026/`; el logo es `assets/img/logo-blanco.png`. Las imágenes de los materiales (portadas, foto del cardón) se cargan desde https://sanblasreservaambiental.org/materiales/.
-- La versión institucional se genera con `python scripts/build_navidad_2026.py` (Python 3 sin dependencias). La primera versión es estática.
+- La versión institucional se genera con `python scripts/build_navidad_2026_profesorado.py` (Python 3 sin dependencias). La primera versión es estática.
 - La baja es respondiendo «BAJA». La primera versión enlaza en el pie `materiales/privacidad.html`, que solo existe cuando se fusiona el PR #30 de materiales.
 - Igual que los del hotel: los `.eml` llevan `X-Unsent: 1` y no tienen destinatarios. Generar o publicar no envía nada.
 
