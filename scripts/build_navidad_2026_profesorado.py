@@ -69,7 +69,6 @@ L = {
  "correo": f"mailto:{MAIL}",
  "tel": "tel:+34922097040",
  "wa": "https://wa.me/34922097040",
- "gd": "https://gofiodesign.eu/",
 }
 I = {
  "cabecera": IMG + "cabecera.jpg",
@@ -78,7 +77,6 @@ I = {
  "guias": IMG + "guias-campo.jpg",
  "cardon": M + "guias/fotos/cardon.jpg",
  "geologia": M + "portada/guia-geologia.jpg",
- "mono": IMG + "monograma-gd.png",
 }
 
 # Paleta (dossier/estilo.css + oro de materiales)
@@ -346,9 +344,6 @@ html = f'''<!doctype html>
       Aprender del territorio. Escuchar su memoria. Compartirla entre generaciones.<br><br>
       Si no quieren recibir más correos nuestros, respondan a este mensaje con la palabra <a href="{h(L['baja'])}" style="color:{SUAVE};font-weight:bold;">BAJA</a>.<br>
       Foto del cardón: Jakob Fahr, CC BY-NC, vía iNaturalist.
-    </td></tr>
-    <tr><td align="center" style="padding:16px 0 0;">
-      <a href="{L['gd']}" title="Diseño: Gofio Design"><img src="{I['mono']}" width="20" height="20" alt="Gofio Design" style="display:block;border:0;width:20px;height:20px;"></a>
     </td></tr>
   </table>
 
