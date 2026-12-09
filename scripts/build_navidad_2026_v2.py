@@ -316,7 +316,7 @@ def profesorado():
     materiales = utm("https://sanblasreservaambiental.org/materiales/", camp, "materiales")
     reservar = utm("https://sanblasreservaambiental.org/dossier/#reservar", camp, "reservar")
     dossier = utm("https://sanblasreservaambiental.org/dossier/", camp, "dossier")
-    online = utm(f"{WEB}/profesorado/navidad-2026/es-v2.html", camp, "ver-online")
+    online = utm(f"{WEB}/profesorado/navidad-2026/es-v3.html", camp, "ver-online")
     compartir = (
         "mailto:?subject=" + quote("Una salida para tu grupo: San Blas Reserva Ambiental")
         + "&body=" + quote(
@@ -400,7 +400,7 @@ El equipo de San Blas Reserva Ambiental
 --
 Si no quieren recibir más correos nuestros, respondan con el asunto BAJA.
 """
-    guardar(RAIZ / "profesorado" / "navidad-2026" / "es-v2", t)
+    guardar(RAIZ / "profesorado" / "navidad-2026" / "es-v3", t)
 
 
 if __name__ == "__main__":
