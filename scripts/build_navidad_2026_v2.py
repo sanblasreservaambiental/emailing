@@ -191,7 +191,7 @@ def huespedes(lang):
         )
         b = [
             dict(etiqueta="¿Aún no nos conocen?", color="#46602b",
-                 titulo="Vengan al barranco en 2027",
+                 titulo="San Blas Reserva Ambiental",
                  parrafos=["La roca de una erupción de hace 170.000 años, el cardonal-tabaibal y las huellas de los antiguos canarios, siempre con una persona guía.",
                            "<strong>Visita completa</strong> (3 h): de martes a sábado, 9:30. Adultos 15 €, niños 8 €.<br>"
                            "<strong>Opción cómoda</strong>, solo interiores (1 h): martes, jueves y viernes, 11:30. 10 €."],
@@ -218,7 +218,7 @@ Todo el equipo de San Blas Reserva Ambiental les desea una feliz Navidad y un 20
 Nuestro regalo: el catálogo de especies de la Reserva. 82 plantas y animales, con su nombre canario. Funciona en el móvil, también sin conexión.
 {catalogo}
 
-¿AÚN NO NOS CONOCEN? VENGAN AL BARRANCO EN 2027
+¿AÚN NO NOS CONOCEN? SAN BLAS RESERVA AMBIENTAL
 La roca de una erupción de hace 170.000 años, el cardonal-tabaibal y las huellas de los antiguos canarios, siempre con una persona guía.
 - Visita completa (3 h): de martes a sábado, 9:30. Adultos 15 €, niños 8 €.
 - Opción cómoda, solo interiores (1 h): martes, jueves y viernes, 11:30. 10 €.
@@ -257,7 +257,7 @@ Si no quieren recibir más correos nuestros, respondan con el asunto BAJA.
         )
         b = [
             dict(etiqueta="Haven't visited yet?", color="#46602b",
-                 titulo="Come to the ravine in 2027",
+                 titulo="San Blas Reserva Ambiental",
                  parrafos=["Rock from an eruption 170,000 years ago, the cardonal-tabaibal scrubland and the traces of the ancient Canarians, always with a guide.",
                            "<strong>Complete visit</strong> (3 h): Tuesday to Saturday, 9:30. Adults €15, children €8.<br>"
                            "<strong>The easy option</strong>, indoors only (1 h): Tuesday, Thursday and Friday, 11:30. €10."],
@@ -284,7 +284,7 @@ Everyone at San Blas Reserva Ambiental wishes you a merry Christmas and a 2027 f
 Our gift to you: the Reserve's species catalogue. 82 plants and animals, with their Canarian names. It works on your phone, even offline.
 {catalogo}
 
-HAVEN'T VISITED YET? COME TO THE RAVINE IN 2027
+HAVEN'T VISITED YET? SAN BLAS RESERVA AMBIENTAL
 Rock from an eruption 170,000 years ago, the cardonal-tabaibal scrubland and the traces of the ancient Canarians, always with a guide.
 - Complete visit (3 h): Tuesday to Saturday, 9:30. Adults €15, children €8.
 - The easy option, indoors only (1 h): Tuesday, Thursday and Friday, 11:30. €10.
