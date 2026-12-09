@@ -177,59 +177,59 @@ def huespedes(lang):
         t = dict(
             lang="es", title="Feliz Navidad · San Blas Reserva Ambiental",
             asunto="🎄 Su regalo de Navidad desde San Blas",
-            preheader="Le esperamos en 2027. Y si ya nos visitó, cuéntenos qué le pareció.",
-            online_txt="¿No ve bien este correo?", online_link="Ábralo en el navegador", online=online,
+            preheader="Te esperamos en 2027. Y si ya nos visitaste, cuéntanos qué te pareció.",
+            online_txt="¿No se ve bien?", online_link="Abre este correo en el navegador", online=online,
             alt="La presa de San Blas entre paredes de ignimbrita, bajo una estrella dorada",
             kicker="Navidad 2026 &nbsp;&#10022;&nbsp; Felices fiestas",
             h1="Feliz Navidad desde San Blas Reserva Ambiental",
             saludo="Hola:",
-            intro=["Todo el equipo de San Blas Reserva Ambiental le desea una feliz Navidad y un 2027 lleno de buenos paseos.",
+            intro=["Todo el equipo de San Blas Reserva Ambiental te desea una feliz Navidad y un 2027 lleno de buenos paseos.",
                    f'Nuestro regalo: el <a href="{escape(catalogo)}" style="color:#2f6d9b;font-weight:bold;">catálogo de especies</a> de la Reserva. 82 plantas y animales, con su nombre canario. Funciona en el móvil, también sin conexión.'],
             despedida="¡Feliz Navidad y próspero 2027!", firma="El equipo de San Blas Reserva Ambiental",
             tel="teléfono o WhatsApp", baja="BAJA",
-            baja_txt="Si no quiere recibir más correos nuestros, responda con el asunto BAJA.",
+            baja_txt="Si no quieres recibir más correos nuestros, responde con el asunto BAJA.",
         )
         b = [
-            dict(etiqueta="¿Aún no nos conoce?", color="#46602b",
+            dict(etiqueta="¿Aún no nos conoces?", color="#46602b",
                  titulo="San Blas Reserva Ambiental",
                  parrafos=["La roca de una erupción de hace 170.000 años, el cardonal-tabaibal y las huellas de los antiguos canarios, siempre con una persona guía.",
                            "<strong>Visita completa</strong> (3 h): de martes a sábado, 9:30. Adultos 15 €, niños 8 €.<br>"
                            "<strong>Opción cómoda</strong>, solo interiores (1 h): martes, jueves y viernes, 11:30. 10 €."],
                  cta_html=boton("Ver fechas y reservar", ficha), borde=False,
                  imagen=f"{IMG}/img_tour_walking_family.jpg", alt="Una familia camina con la guía por el sendero del barranco"),
-            dict(etiqueta="¿Ya nos visitó?", color="#e2b850",
-                 titulo="Cuéntenos qué le pareció",
-                 parrafos=["Dedique un minuto a valorar su estancia en el Barceló Tenerife y, si quiere, mencione la visita a San Blas. Su opinión ayuda a otros viajeros."],
+            dict(etiqueta="¿Ya nos visitaste?", color="#e2b850",
+                 titulo="Cuéntanos qué te pareció",
+                 parrafos=["Dedica un minuto a valorar tu estancia en el Barceló Tenerife y, si quieres, menciona la visita a San Blas. Tu opinión ayuda a otros viajeros."],
                  cta_html=estrellas(resenas, "Valorar mi estancia en Tripadvisor", "#ffffff"), fondo="#1a1614", oscuro=True, centrado=True),
-            dict(etiqueta="Pase la voz", color="#ffe7a8",
-                 titulo="¿Conoce a alguien que viene a Tenerife?",
-                 parrafos=["Reenvíele este correo o mándele la visita por WhatsApp. Las mejores recomendaciones llegan de quien ya ha estado."],
+            dict(etiqueta="Comparte", color="#ffe7a8",
+                 titulo="¿Conoces a alguien que viene a Tenerife?",
+                 parrafos=["Reenvíale este correo o mándale la visita por WhatsApp. Las mejores recomendaciones llegan de quien ya ha estado."],
                  cta_html=boton("Compartir por WhatsApp", wa, relleno="#ffffff", color="#a8492a", centrado=True), fondo="#a8492a", oscuro=True, centrado=True),
         ]
-        texto = f"""¿No ve bien este correo? Ábralo en el navegador:
+        texto = f"""¿No se ve bien? Abre este correo en el navegador:
 {online}
 
 FELIZ NAVIDAD DESDE SAN BLAS RESERVA AMBIENTAL
 
 Hola:
 
-Todo el equipo de San Blas Reserva Ambiental le desea una feliz Navidad y un 2027 lleno de buenos paseos.
+Todo el equipo de San Blas Reserva Ambiental te desea una feliz Navidad y un 2027 lleno de buenos paseos.
 
 Nuestro regalo: el catálogo de especies de la Reserva. 82 plantas y animales, con su nombre canario. Funciona en el móvil, también sin conexión.
 {catalogo}
 
-¿AÚN NO NOS CONOCE? SAN BLAS RESERVA AMBIENTAL
+¿AÚN NO NOS CONOCES? SAN BLAS RESERVA AMBIENTAL
 La roca de una erupción de hace 170.000 años, el cardonal-tabaibal y las huellas de los antiguos canarios, siempre con una persona guía.
 - Visita completa (3 h): de martes a sábado, 9:30. Adultos 15 €, niños 8 €.
 - Opción cómoda, solo interiores (1 h): martes, jueves y viernes, 11:30. 10 €.
 Ver fechas y reservar: {ficha}
 
-¿YA NOS VISITÓ? CUÉNTENOS QUÉ LE PARECIÓ
-Dedique un minuto a valorar su estancia en el Barceló Tenerife y, si quiere, mencione la visita a San Blas.
+¿YA NOS VISITASTE? CUÉNTANOS QUÉ TE PARECIÓ
+Dedica un minuto a valorar tu estancia en el Barceló Tenerife y, si quieres, menciona la visita a San Blas.
 Valorar mi estancia en Tripadvisor: {resenas}
 
-PASE LA VOZ
-¿Conoce a alguien que viene a Tenerife? Reenvíele este correo o mándele la visita por WhatsApp.
+COMPARTE
+¿Conoces a alguien que viene a Tenerife? Reenvíale este correo o mándale la visita por WhatsApp.
 {wa}
 
 ¡Feliz Navidad y próspero 2027!
@@ -237,7 +237,7 @@ El equipo de San Blas Reserva Ambiental
 {CORREO} · +34 922 097 040 (teléfono o WhatsApp)
 
 --
-Si no quiere recibir más correos nuestros, responda con el asunto BAJA.
+Si no quieres recibir más correos nuestros, responde con el asunto BAJA.
 """
     else:
         t = dict(
@@ -267,7 +267,7 @@ Si no quiere recibir más correos nuestros, responda con el asunto BAJA.
                  titulo="Tell us what you thought",
                  parrafos=["Take a minute to review your stay at Barceló Tenerife and, if you like, mention your visit to San Blas. Your review helps other travellers."],
                  cta_html=estrellas(resenas, "Review my stay on Tripadvisor", "#ffffff"), fondo="#1a1614", oscuro=True, centrado=True),
-            dict(etiqueta="Spread the word", color="#ffe7a8",
+            dict(etiqueta="Share", color="#ffe7a8",
                  titulo="Know someone coming to Tenerife?",
                  parrafos=["Forward them this email or send them the visit on WhatsApp. The best recommendations come from people who've been."],
                  cta_html=boton("Share on WhatsApp", wa, relleno="#ffffff", color="#a8492a", centrado=True), fondo="#a8492a", oscuro=True, centrado=True),
@@ -294,7 +294,7 @@ ALREADY VISITED? TELL US WHAT YOU THOUGHT
 Take a minute to review your stay at Barceló Tenerife and, if you like, mention your visit to San Blas.
 Review my stay on Tripadvisor: {resenas}
 
-SPREAD THE WORD
+SHARE
 Know someone coming to Tenerife? Forward them this email or send them the visit on WhatsApp.
 {wa}
 
@@ -320,7 +320,7 @@ def profesorado():
     compartir = (
         "mailto:?subject=" + quote("Una salida para tu grupo: San Blas Reserva Ambiental")
         + "&body=" + quote(
-            "Hola:\n\nTe paso esto por si te interesa para tu grupo. San Blas Reserva Ambiental (San Miguel de Abona) "
+            "Estimado miembro de la comunidad educativa:\n\nTe paso esto por si te interesa para tu grupo. San Blas Reserva Ambiental (San Miguel de Abona) "
             "hace visitas guiadas para 3º de Primaria a Bachillerato y FP, y tiene materiales gratuitos para el aula:\n"
             "https://sanblasreservaambiental.org/materiales/\n\nInformación y reservas para 2027:\n"
             "https://sanblasreservaambiental.org/dossier/\n")
@@ -330,16 +330,16 @@ def profesorado():
         lang="es", title="Feliz Navidad · San Blas Reserva Ambiental",
         asunto="🎄 Gracias por este curso: materiales gratis y fechas para 2027",
         preheader="Gracias por un curso de descubrimientos. Materiales nuevos y fechas para 2027.",
-        online_txt="¿No ve bien este correo?", online_link="Ábralo en el navegador", online=online,
+        online_txt="¿No se ve bien?", online_link="Abre este correo en el navegador", online=online,
         alt="La presa de San Blas entre paredes de ignimbrita, bajo una estrella dorada",
         kicker="Navidad 2026 &nbsp;&#10022;&nbsp; Felices fiestas",
         h1="Feliz Navidad desde San Blas Reserva Ambiental",
-        saludo="Hola:",
-        intro=["Todo el equipo de San Blas Reserva Ambiental le desea una feliz Navidad y un 2027 lleno de buenas preguntas.",
+        saludo="Estimado miembro de la comunidad educativa:",
+        intro=["Todo el equipo de San Blas Reserva Ambiental te desea una feliz Navidad y un 2027 lleno de buenas preguntas.",
                "Gracias a los 43 grupos escolares y a los más de 2.300 alumnos y alumnas que eligieron San Blas el curso pasado para aprender fuera del aula."],
         despedida="¡Feliz Navidad y próspero 2027!", firma="El equipo de San Blas Reserva Ambiental",
         tel="teléfono o WhatsApp", baja="BAJA",
-        baja_txt="Si no quiere recibir más correos nuestros, responda con el asunto BAJA.",
+        baja_txt="Si no quieres recibir más correos nuestros, responde con el asunto BAJA.",
     )
     t["bloques"] = [
         dict(etiqueta="Nuevo este otoño · Gratis", color="#46602b",
@@ -350,29 +350,29 @@ def profesorado():
              cta_html=boton("Ver los materiales", materiales, relleno="#46602b"), borde=False,
              imagen=f"{IMG}/navidad-2026/guias-campo.jpg", alt="Portadas de las guías de campo de plantas, vertebrados e insectos"),
         dict(etiqueta="Curso 2026–2027", color="#a8492a",
-             titulo="¿Incluimos San Blas en su programación de 2027?",
+             titulo="¿Incluimos San Blas en tu programación de 2027?",
              parrafos=["Visita guiada de 2,5 a 3 h, de 3º de Primaria a Bachillerato y FP, para grupos de 20 a 100. "
                        "Alumnado de Tenerife: 10 €; no residente: 22,50 €; profesorado acompañante: gratis.",
-                       f'Cuéntenos el centro, los cursos, el número aproximado de alumnos y dos o tres fechas posibles. <a href="{escape(dossier)}" style="color:#2f6d9b;">Dossier de la visita</a>.'],
+                       f'Cuéntanos el centro, los cursos, el número aproximado de alumnos y dos o tres fechas posibles. <a href="{escape(dossier)}" style="color:#2f6d9b;">Dossier de la visita</a>.'],
              cta_html=boton("Solicitar una fecha", reservar)),
-        dict(etiqueta="¿Ya vino con su grupo?", color="#e2b850",
-             titulo="Su opinión nos ayuda a llegar a más centros",
-             parrafos=["Valorar la visita le llevará un minuto. Así otros docentes sabrán qué pueden esperar."],
+        dict(etiqueta="¿Ya viniste con tu grupo?", color="#e2b850",
+             titulo="Tu opinión nos ayuda a llegar a más centros",
+             parrafos=["Valorar la visita te llevará un minuto. Así otros docentes sabrán qué pueden esperar."],
              cta_html=estrellas(RESENAS, "Valorar la visita", "#ffffff"), fondo="#1a1614", oscuro=True, centrado=True),
-        dict(etiqueta="Pase la voz", color="#ffe7a8",
+        dict(etiqueta="Comparte", color="#ffe7a8",
              titulo="¿Algún compañero o compañera planea salidas?",
-             parrafos=["Reenvíele este correo o mándele la información con un clic. "
+             parrafos=["Reenvíale este correo o mándale la información con un clic. "
                        f'Si quiere recibir nuestras novedades, que nos escriba <a href="{escape(alta)}" style="color:#ffffff;font-weight:bold;">con el asunto «Abonarme a novedades educativas»</a>.'],
              cta_html=boton("Enviar a un compañero", compartir, relleno="#ffffff", color="#a8492a", centrado=True), fondo="#a8492a", oscuro=True, centrado=True),
     ]
-    t["texto"] = f"""¿No ve bien este correo? Ábralo en el navegador:
+    t["texto"] = f"""¿No se ve bien? Abre este correo en el navegador:
 {online}
 
 FELIZ NAVIDAD DESDE SAN BLAS RESERVA AMBIENTAL
 
-Hola:
+Estimado miembro de la comunidad educativa:
 
-Todo el equipo de San Blas Reserva Ambiental le desea una feliz Navidad y un 2027 lleno de buenas preguntas.
+Todo el equipo de San Blas Reserva Ambiental te desea una feliz Navidad y un 2027 lleno de buenas preguntas.
 
 Gracias a los 43 grupos escolares y a los más de 2.300 alumnos y alumnas que eligieron San Blas el curso pasado para aprender fuera del aula.
 
@@ -380,25 +380,25 @@ NUEVO ESTE OTOÑO · GRATIS
 Materiales para antes, durante y después de la visita: guías de campo de plantas, vertebrados e insectos en cinco idiomas, el catálogo de 82 especies y la guía de geología, que funcionan sin conexión. También dossieres de fuentes para ESO y Bachillerato y los cuadernos pre-visita y post-visita. Todo adaptado por niveles y en Word para editarlo.
 Ver los materiales: {materiales}
 
-¿INCLUIMOS SAN BLAS EN SU PROGRAMACIÓN DE 2027?
+¿INCLUIMOS SAN BLAS EN TU PROGRAMACIÓN DE 2027?
 Visita guiada de 2,5 a 3 h, de 3º de Primaria a Bachillerato y FP, para grupos de 20 a 100. Alumnado de Tenerife: 10 €; no residente: 22,50 €; profesorado acompañante: gratis.
-Cuéntenos el centro, los cursos, el número aproximado de alumnos y dos o tres fechas posibles.
+Cuéntanos el centro, los cursos, el número aproximado de alumnos y dos o tres fechas posibles.
 Solicitar una fecha: {reservar}
 Dossier de la visita: {dossier}
 
-¿YA VINO CON SU GRUPO?
-Valorar la visita le llevará un minuto. Así otros docentes sabrán qué pueden esperar.
+¿YA VINISTE CON TU GRUPO?
+Valorar la visita te llevará un minuto. Así otros docentes sabrán qué pueden esperar.
 Valorar la visita: {RESENAS}
 
-PASE LA VOZ
-¿Algún compañero o compañera planea salidas? Reenvíele este correo. Si quiere recibir nuestras novedades, que nos escriba a {CORREO} con el asunto «Abonarme a novedades educativas».
+COMPARTE
+¿Algún compañero o compañera planea salidas? Reenvíale este correo. Si quiere recibir nuestras novedades, que nos escriba a {CORREO} con el asunto «Abonarme a novedades educativas».
 
 ¡Feliz Navidad y próspero 2027!
 El equipo de San Blas Reserva Ambiental
 {CORREO} · +34 922 097 040 (teléfono o WhatsApp)
 
 --
-Si no quiere recibir más correos nuestros, responda con el asunto BAJA.
+Si no quieres recibir más correos nuestros, responde con el asunto BAJA.
 """
     guardar(RAIZ / "profesorado" / "navidad-2026" / "es-v3", t)
 
