@@ -25,6 +25,20 @@ Felicitación con la reserva como experiencia de naturaleza y patrimonio, las gu
 
 Se genera con `python scripts/build_navidad_2026.py`, que además comprueba que horarios, duraciones y precios coinciden con `mailing/emails/hotel-content.json`. Generarlo no envía nada.
 
+### Versión 2 (corta) · Navidad 2026
+
+Versiones cortas (unas 200–290 palabras) que hacen tres cosas: captar (reservar), pedir valoración a quien ya vino y animar a recomendar. Las versiones anteriores se conservan sin cambios.
+
+| Correo | Asunto | Archivos |
+|---|---|---|
+| Huéspedes ES | 🎄 Su regalo de Navidad desde San Blas | [es-v2.html](hotel/navidad-2026/es-v2.html) · [.txt](hotel/navidad-2026/es-v2.txt) · [.eml](hotel/navidad-2026/es-v2.eml) |
+| Huéspedes EN | 🎄 A Christmas gift for you from San Blas | [en-v2.html](hotel/navidad-2026/en-v2.html) · [.txt](hotel/navidad-2026/en-v2.txt) · [.eml](hotel/navidad-2026/en-v2.eml) |
+| Profesorado | 🎄 Gracias por este curso: materiales gratis y fechas para 2027 | [navidad-2026-v2.html](profesorado/correo/navidad-2026-v2.html) · [.txt](profesorado/correo/navidad-2026-v2.txt) · [.eml](profesorado/correo/navidad-2026-v2.eml) |
+
+- Huéspedes: solo el catálogo de especies como material; las reseñas van al **hotel Barceló Tenerife** en Tripadvisor, no a la Reserva.
+- Profesorado: todos los materiales en un solo enlace; reseñas de la Reserva (fastreview).
+- Se generan con `python scripts/build_navidad_2026_v2.py`. Generarlo no envía nada.
+
 ## Correos para el profesorado
 
 Correo de Navidad 2026 para centros educativos y profesorado, en **`profesorado/correo/`**. Hay dos propuestas para elegir:
