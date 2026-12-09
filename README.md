@@ -17,6 +17,14 @@ Los HTML sirven para revisar y reutilizar el contenido. Los EML son borradores m
 
 Cada correo presenta brevemente las dos modalidades y destaca el descuento para huéspedes, dejando los precios en la web; incluye una ficha visual enlazada a la web y enlaces a los ocho idiomas. Los horarios, las condiciones y el formulario están en la ficha web. Al cierre, cinco estrellas enlazan a [FastReview](https://app.fastreview.pro/home/A5q3G8kVo1eM6Zr); son un enlace, no un selector de puntuación.
 
+## Correo de Navidad 2026 para huéspedes
+
+En **`hotel/navidad-2026/`**, en español (`es.html`, `es.txt`, `es.eml`) e inglés (`en.*`). Vistas públicas: [español](https://emailing.sanblasreservaambiental.org/hotel/navidad-2026/es.html) y [inglés](https://emailing.sanblasreservaambiental.org/hotel/navidad-2026/en.html); son también el destino de «Ábranlo en el navegador».
+
+Felicitación con la reserva como experiencia de naturaleza y patrimonio, las guías de campo en cinco idiomas, el catálogo de especies, la guía de geología e iNaturalist, y las dos modalidades con horario, duración y precio para huéspedes. Firma «El equipo de San Blas Reserva Ambiental» y baja respondiendo BAJA (UNSUBSCRIBE en inglés). Imágenes en `assets/img/navidad-2026/`; la tabaiba dulce es CC0 de iNaturalist.
+
+Se genera con `python scripts/build_navidad_2026.py`, que además comprueba que horarios, duraciones y precios coinciden con `mailing/emails/hotel-content.json`. Generarlo no envía nada.
+
 ## Correos para el profesorado
 
 Correo de Navidad 2026 para centros educativos y profesorado, en **`profesorado/correo/`**. Hay dos propuestas para elegir:
