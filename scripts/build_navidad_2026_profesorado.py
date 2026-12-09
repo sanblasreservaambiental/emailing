@@ -155,7 +155,7 @@ html = f'''<!doctype html>
   <!-- Ver online -->
   <table role="presentation" class="contenedor" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;">
     <tr><td class="pad" align="center" style="padding:6px 24px 14px;font-family:{SANS};font-size:13px;line-height:18px;color:{SUAVE};">
-      ¿No ven bien este correo? <a href="{h(L['online'])}" style="color:{BASALTO};font-weight:bold;">Ábranlo en el navegador</a>
+      ¿No se ve bien? <a href="{h(L['online'])}" style="color:{BASALTO};font-weight:bold;">Abre este correo en el navegador</a>
     </td></tr>
   </table>
 
@@ -169,16 +169,16 @@ html = f'''<!doctype html>
       <img src="{I['logo']}" width="80" alt="San Blas Reserva Ambiental, Tenerife" style="display:block;border:0;margin:0 0 22px;">
       <p style="margin:0 0 10px;font-family:{SANS};font-size:13px;line-height:18px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase;color:{ORO};">Navidad 2026 &nbsp;&#10022;&nbsp; Felices fiestas</p>
       <h1 class="h1" style="margin:0 0 14px;font-family:{SANS};font-size:34px;line-height:40px;font-weight:bold;color:#ffffff;">Feliz Navidad y feliz 2027 desde el barranco de San Blas</h1>
-      <p style="margin:0;font-family:{SERIF};font-size:17px;line-height:26px;color:{IGN};">Gracias por otro año de descubrimientos compartidos. Les presentamos los nuevos recursos para preparar la visita en el aula, vivirla en el territorio y continuarla en el centro.</p>
+      <p style="margin:0;font-family:{SERIF};font-size:17px;line-height:26px;color:{IGN};">Gracias por otro año de descubrimientos compartidos. Te presentamos los nuevos recursos para preparar la visita en el aula, vivirla en el territorio y continuarla en el centro.</p>
     </td></tr>
     <tr><td height="4" bgcolor="{ALM}" style="height:4px;line-height:4px;font-size:4px;background:{ALM};">&nbsp;</td></tr>
 
     <!-- 2 y 3. Felicitación y agradecimiento -->
     <tr><td class="pad texto" style="padding:38px 40px 0;font-family:{SERIF};font-size:17px;line-height:27px;color:{BASALTO};">
-      <p style="margin:0 0 16px;font-family:{SANS};font-size:19px;font-weight:bold;">Estimada comunidad educativa:</p>
-      <p style="{P}">En nombre de todo el equipo de San Blas Reserva Ambiental, les deseamos una feliz Navidad y un 2027 lleno de buenas preguntas.</p>
-      <p style="{P}">Queremos darles las gracias de corazón. A los centros educativos, equipos directivos, docentes y responsables de actividades complementarias que eligieron San Blas para aprender fuera del aula, y a las familias que comparten sus recuerdos con el alumnado en el concurso <em>Cuando mis abuelos tenían mi edad</em>. El curso pasado nos visitaron 43 grupos escolares y más de 2.300 alumnos y alumnas: cada una de esas mañanas en el barranco nos enseñó algo también a nosotros.</p>
-      <p style="margin:0;">Nuestro trabajo no termina cuando el alumnado sale de la Reserva. Por eso este otoño lo dedicamos a crear materiales para seguir aprendiendo en clase. Aquí los tienen.</p>
+      <p style="margin:0 0 16px;font-family:{SANS};font-size:19px;font-weight:bold;">Estimado miembro de la comunidad educativa:</p>
+      <p style="{P}">En nombre de todo el equipo de San Blas Reserva Ambiental, te deseamos una feliz Navidad y un 2027 lleno de buenas preguntas.</p>
+      <p style="{P}">Queremos darte las gracias de corazón. A los centros educativos, equipos directivos, docentes y responsables de actividades complementarias que eligieron San Blas para aprender fuera del aula, y a las familias que comparten sus recuerdos con el alumnado en el concurso <em>Cuando mis abuelos tenían mi edad</em>. El curso pasado nos visitaron 43 grupos escolares y más de 2.300 alumnos y alumnas: cada una de esas mañanas en el barranco nos enseñó algo también a nosotros.</p>
+      <p style="margin:0;">Nuestro trabajo no termina cuando el alumnado sale de la Reserva. Por eso este otoño lo dedicamos a crear materiales para seguir aprendiendo en clase. Aquí los tienes.</p>
     </td></tr>
 
 {SEP}
@@ -254,7 +254,7 @@ html = f'''<!doctype html>
     </td></tr>
 
     <tr><td class="pad" align="center" style="padding:30px 40px 6px;">
-      {boton("Descubran nuestros nuevos materiales", L['materiales'], ALM, "#ffffff")}
+      {boton("Descubre nuestros nuevos materiales", L['materiales'], ALM, "#ffffff")}
     </td></tr>
 
 {SEP}
@@ -279,7 +279,7 @@ html = f'''<!doctype html>
           </td>
         </tr>
       </table>
-      <p style="margin:18px 0 10px;font-family:{SANS};font-size:15px;line-height:22px;color:{BASALTO};">¿Diseñaron una actividad que funcionó o echan algo en falta? Escríbannos:</p>
+      <p style="margin:18px 0 10px;font-family:{SANS};font-size:15px;line-height:22px;color:{BASALTO};">¿Diseñaste una actividad que funcionó o echas algo en falta? Escríbenos:</p>
       <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
         <td class="bp" style="padding:0 10px 10px 0;">{boton("Enviar una actividad", L['actividad'], BASALTO, "#ffffff")}</td>
         <td class="bp" style="padding:0 0 10px 0;">{boton("Tengo una sugerencia", L['sugerencia'], IGN, BASALTO)}</td>
@@ -309,7 +309,7 @@ html = f'''<!doctype html>
 
     <!-- 7. Invitación: recursos y visitas en 2027 -->
     <tr><td class="pad" style="padding:26px 40px 0;">
-      {titulo_sec("Curso 2026–2027", "¿Incluimos San Blas en su programación de 2027?")}
+      {titulo_sec("Curso 2026–2027", "¿Incluimos San Blas en tu programación de 2027?")}
       <p class="texto" style="margin:0 0 16px;font-family:{SERIF};font-size:17px;line-height:27px;color:{BASALTO};">Visita guiada de 3º de Primaria a Bachillerato y FP, con cuadernos gratuitos para el aula. Estos son los datos para planificarla:</p>
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:2px solid {BASALTO};">
         <tr>{ficha("Duración", "2,5–3 h")}{ficha("Recorrido, fácil", "2 km")}{ficha("Grupo por jornada", "20–100", ultimo=True)}</tr>
@@ -318,8 +318,8 @@ html = f'''<!doctype html>
       <p style="margin:14px 0 22px;font-family:{SERIF};font-size:15px;line-height:23px;color:{SUAVE};">Desde las 9:30 h o a la llegada de la guagua. Cada alumno o alumna trae su desayuno. Espacios interiores adaptados para movilidad reducida. Para más de 100 alumnos y alumnas, preparamos una oferta especial. Todo el detalle, en el {enlace("dossier de la visita", L['dossier'], SUAVE)}.</p>
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{BASALTO}" style="background:{BASALTO};border-radius:8px;">
         <tr><td style="padding:26px 26px 28px;font-family:{SANS};color:{IGN};">
-          <p style="margin:0 0 6px;font-size:21px;line-height:27px;font-weight:bold;color:#ffffff;">Reserven su fecha para 2027</p>
-          <p style="margin:0 0 20px;font-family:{SERIF};font-size:16px;line-height:24px;">Cuéntennos el centro, los cursos, el número aproximado de alumnado y dos o tres fechas posibles.</p>
+          <p style="margin:0 0 6px;font-size:21px;line-height:27px;font-weight:bold;color:#ffffff;">Reserva tu fecha para 2027</p>
+          <p style="margin:0 0 20px;font-family:{SERIF};font-size:16px;line-height:24px;">Cuéntanos el centro, los cursos, el número aproximado de alumnado y dos o tres fechas posibles.</p>
           {boton("Solicitar una fecha", L['reservar'], ORO, BASALTO)}
           <p style="margin:20px 0 0;font-size:15px;line-height:24px;">
             <a href="{L['correo']}" style="color:#ffffff;font-weight:bold;text-decoration:none;">{MAIL}</a><br>
@@ -331,9 +331,9 @@ html = f'''<!doctype html>
 
     <!-- 8. Despedida -->
     <tr><td class="pad texto" style="padding:34px 40px 40px;font-family:{SERIF};font-size:17px;line-height:27px;color:{BASALTO};">
-      <p style="{P}">Gracias por compartir con nosotros otro año de descubrimientos. Que estas fiestas les traigan descanso y buena compañía, y que 2027 nos encuentre de nuevo en el barranco, aprendiendo juntos a leer Canarias.</p>
+      <p style="{P}">Gracias por compartir con nosotros otro año de descubrimientos. Que estas fiestas te traigan descanso y buena compañía, y que 2027 nos encuentre de nuevo en el barranco, aprendiendo juntos a leer Canarias.</p>
       <p style="margin:0;">¡Feliz Navidad y próspero 2027!<br><span style="font-family:{SANS};font-size:15px;font-weight:bold;">El equipo de San Blas Reserva Ambiental</span></p>
-      <p style="margin:18px 0 0;font-family:{SANS};font-size:14px;line-height:21px;color:{SUAVE};">¿Algún compañero o compañera quiere recibir estas novedades? Reenvíenle este correo: con {enlace("Abonarme a novedades educativas", L['abonarme'], SUAVE)} se apunta en un momento.</p>
+      <p style="margin:18px 0 0;font-family:{SANS};font-size:14px;line-height:21px;color:{SUAVE};">¿Algún compañero o compañera quiere recibir estas novedades? Reenvíale este correo: con {enlace("Abonarme a novedades educativas", L['abonarme'], SUAVE)} se apunta en un momento.</p>
     </td></tr>
   </table>
 
@@ -342,7 +342,7 @@ html = f'''<!doctype html>
     <tr><td class="pad" align="center" style="padding:22px 30px 0;font-family:{SANS};font-size:12px;line-height:18px;color:{SUAVE};">
       San Blas Reserva Ambiental, San Miguel de Abona, Tenerife.<br>
       Aprender del territorio. Escuchar su memoria. Compartirla entre generaciones.<br><br>
-      Si no quieren recibir más correos nuestros, respondan a este mensaje con la palabra <a href="{h(L['baja'])}" style="color:{SUAVE};font-weight:bold;">BAJA</a>.<br>
+      Si no quieres recibir más correos nuestros, responde a este mensaje con la palabra <a href="{h(L['baja'])}" style="color:{SUAVE};font-weight:bold;">BAJA</a>.<br>
       Foto del cardón: Jakob Fahr, CC BY-NC, vía iNaturalist.
     </td></tr>
   </table>
@@ -354,19 +354,19 @@ html = f'''<!doctype html>
 </html>
 '''
 
-txt = f'''¿No ven bien este correo? Ábranlo en el navegador:
+txt = f'''¿No se ve bien? Abre este correo en el navegador:
 {ONLINE}
 
 NAVIDAD 2026 · FELICES FIESTAS
 Feliz Navidad y feliz 2027 desde el barranco de San Blas
 
-Estimada comunidad educativa:
+Estimado miembro de la comunidad educativa:
 
-En nombre de todo el equipo de San Blas Reserva Ambiental, les deseamos una feliz Navidad y un 2027 lleno de buenas preguntas.
+En nombre de todo el equipo de San Blas Reserva Ambiental, te deseamos una feliz Navidad y un 2027 lleno de buenas preguntas.
 
-Queremos darles las gracias de corazón. A los centros educativos, equipos directivos, docentes y responsables de actividades complementarias que eligieron San Blas para aprender fuera del aula, y a las familias que comparten sus recuerdos con el alumnado en el concurso «Cuando mis abuelos tenían mi edad». El curso pasado nos visitaron 43 grupos escolares y más de 2.300 alumnos y alumnas: cada una de esas mañanas en el barranco nos enseñó algo también a nosotros.
+Queremos darte las gracias de corazón. A los centros educativos, equipos directivos, docentes y responsables de actividades complementarias que eligieron San Blas para aprender fuera del aula, y a las familias que comparten sus recuerdos con el alumnado en el concurso «Cuando mis abuelos tenían mi edad». El curso pasado nos visitaron 43 grupos escolares y más de 2.300 alumnos y alumnas: cada una de esas mañanas en el barranco nos enseñó algo también a nosotros.
 
-Nuestro trabajo no termina cuando el alumnado sale de la Reserva. Por eso este otoño lo dedicamos a crear materiales para seguir aprendiendo en clase. Aquí los tienen.
+Nuestro trabajo no termina cuando el alumnado sale de la Reserva. Por eso este otoño lo dedicamos a crear materiales para seguir aprendiendo en clase. Aquí los tienes.
 
 ----------------------------------------
 NUEVOS MATERIALES DIDÁCTICOS
@@ -404,7 +404,7 @@ Cuaderno pre-visita: {M}cuadernos/01-cuaderno-previsita.pdf
 Cuaderno post-visita: {M}cuadernos/02-cuaderno-postvisita.pdf
 Fuentes y lecturas: {M}#fuentes
 
->> DESCUBRAN NUESTROS NUEVOS MATERIALES: {M}
+>> DESCUBRE NUESTROS NUEVOS MATERIALES: {M}
 
 ----------------------------------------
 LA INNOVACIÓN EDUCATIVA, UN TRABAJO DE TODOS LOS DÍAS
@@ -416,8 +416,8 @@ Entendemos la educación como un proceso vivo, que pide creatividad, actualizaci
 * Abierto y accesible. Gratuito, con guías en cinco idiomas y webs que funcionan sin conexión en el móvil durante la visita. Siempre enlazamos la última versión y guardamos el histórico de cambios: {M}historico.html
 * Escuchamos al profesorado. Cada material tiene un buzón para avisarnos de errores o proponer mejoras, y reunimos las actividades que el profesorado diseña a partir de la visita.
 
-¿Diseñaron una actividad que funcionó o echan algo en falta? Escríbannos a {MAIL}:
-- Para enviar una actividad, usen el asunto «Repositorio de actividades · [materia] · [curso]».
+¿Diseñaste una actividad que funcionó o echas algo en falta? Escríbenos a {MAIL}:
+- Para enviar una actividad, usa el asunto «Repositorio de actividades · [materia] · [curso]».
 - Para una sugerencia, el asunto «Tengo una sugerencia».
 
 ----------------------------------------
@@ -431,7 +431,7 @@ Por eso pensamos la visita como una secuencia que empieza y termina en clase:
 - Después, de vuelta al centro. El cuaderno post-visita ordena lo aprendido y el concurso «Cuando mis abuelos tenían mi edad» lo lleva a la memoria de cada familia. La visita termina con una pregunta, no con un resumen: ¿qué territorio queremos construir?
 
 ----------------------------------------
-¿INCLUIMOS SAN BLAS EN SU PROGRAMACIÓN DE 2027?
+¿INCLUIMOS SAN BLAS EN TU PROGRAMACIÓN DE 2027?
 Curso 2026–2027
 ----------------------------------------
 Visita guiada de 3º de Primaria a Bachillerato y FP, con cuadernos gratuitos para el aula.
@@ -444,23 +444,23 @@ Visita guiada de 3º de Primaria a Bachillerato y FP, con cuadernos gratuitos pa
 Desde las 9:30 h o a la llegada de la guagua. Cada alumno o alumna trae su desayuno. Espacios interiores adaptados para movilidad reducida. Para más de 100 alumnos y alumnas, preparamos una oferta especial.
 Dossier de la visita: {D}
 
-RESERVEN SU FECHA PARA 2027
-Cuéntennos el centro, los cursos, el número aproximado de alumnado y dos o tres fechas posibles.
+RESERVA TU FECHA PARA 2027
+Cuéntanos el centro, los cursos, el número aproximado de alumnado y dos o tres fechas posibles.
 Solicitar una fecha: {D}#reservar
 {MAIL}
 922 097 040 (teléfono o WhatsApp)
 
-Gracias por compartir con nosotros otro año de descubrimientos. Que estas fiestas les traigan descanso y buena compañía, y que 2027 nos encuentre de nuevo en el barranco, aprendiendo juntos a leer Canarias.
+Gracias por compartir con nosotros otro año de descubrimientos. Que estas fiestas te traigan descanso y buena compañía, y que 2027 nos encuentre de nuevo en el barranco, aprendiendo juntos a leer Canarias.
 
 ¡Feliz Navidad y próspero 2027!
 El equipo de San Blas Reserva Ambiental
 
-¿Algún compañero o compañera quiere recibir estas novedades? Reenvíenle este correo: basta con escribir a {MAIL} con el asunto «Abonarme a novedades educativas».
+¿Algún compañero o compañera quiere recibir estas novedades? Reenvíale este correo: basta con escribir a {MAIL} con el asunto «Abonarme a novedades educativas».
 
 --
 San Blas Reserva Ambiental, San Miguel de Abona, Tenerife.
 Aprender del territorio. Escuchar su memoria. Compartirla entre generaciones.
-Si no quieren recibir más correos nuestros, respondan a este mensaje con la palabra BAJA.
+Si no quieres recibir más correos nuestros, responde a este mensaje con la palabra BAJA.
 Foto del cardón: Jakob Fahr, CC BY-NC, vía iNaturalist.
 '''
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "profesorado", "navidad-2026")
