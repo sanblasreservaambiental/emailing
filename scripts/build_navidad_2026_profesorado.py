@@ -1,5 +1,5 @@
 # Genera el correo de Navidad 2026 para el profesorado (versión institucional):
-# profesorado/correo/navidad-2026.{html,txt,eml}. Ejecutar desde la raíz:
+# profesorado/navidad-2026/es.{html,txt,eml}. Ejecutar desde la raíz:
 #   python scripts/build_navidad_2026_profesorado.py
 import sys, os
 from urllib.parse import quote
@@ -9,7 +9,7 @@ from email.policy import SMTP
 M = "https://sanblasreservaambiental.org/materiales/"
 D = "https://sanblasreservaambiental.org/dossier/"
 E = "https://emailing.sanblasreservaambiental.org/"
-ONLINE = E + "profesorado/correo/navidad-2026.html"
+ONLINE = E + "profesorado/navidad-2026/es.html"
 IMG = E + "assets/img/navidad-2026/"
 CAMP = "navidad2026"
 MAIL = "tenerife.ambiental-res@barcelo.com"
@@ -468,15 +468,15 @@ Aprender del territorio. Escuchar su memoria. Compartirla entre generaciones.
 Si no quieren recibir más correos nuestros, respondan a este mensaje con la palabra BAJA.
 Foto del cardón: Jakob Fahr, CC BY-NC, vía iNaturalist.
 '''
-out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "profesorado", "correo")
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "profesorado", "navidad-2026")
 os.makedirs(out, exist_ok=True)
-open(f"{out}/navidad-2026.html", "w", encoding="utf-8").write(html)
-open(f"{out}/navidad-2026.txt", "w", encoding="utf-8").write(txt)
+open(f"{out}/es.html", "w", encoding="utf-8").write(html)
+open(f"{out}/es.txt", "w", encoding="utf-8").write(txt)
 msg = EmailMessage(policy=SMTP)
 msg["From"] = f"San Blas Reserva Ambiental <{MAIL}>"
 msg["Subject"] = ASUNTO
 msg["X-Unsent"] = "1"
 msg.set_content(txt, cte="quoted-printable")
 msg.add_alternative(html, subtype="html", cte="quoted-printable")
-open(f"{out}/navidad-2026.eml", "wb").write(msg.as_bytes())
+open(f"{out}/es.eml", "wb").write(msg.as_bytes())
 print(len(html.encode()), "bytes HTML")
