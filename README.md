@@ -70,7 +70,7 @@ Dominio: **https://emailing.sanblasreservaambiental.org**.
 | `/hotel/it/` | Italiano |
 | `/hotel/pl/` | Polaco |
 | `/hotel/correo/es.html` y `/hotel/correo/en.html` | Vistas de los dos correos |
-| `/profesorado/navidad-2026/es.html` y `navidad-2026-primera-version.html` | Vistas del correo de Navidad 2026 para el profesorado |
+| `/profesorado/navidad-2026/es.html`, `es-primera-version.html` y `es-v2.html` | Vistas del correo de Navidad 2026 para el profesorado (las antiguas de `/profesorado/correo/` redirigen aquí) |
 
 Los índices de `/mailing/`, `/mailing/emails/` y `/hotel/correo/` también están vacíos. Las rutas anteriores `mailing/emails/intern_email_2.0_{idioma}.html` y `mailing/emails/correo-huespedes-{es,en}.{html,txt,eml}` se conservan por compatibilidad con enlaces compartidos. Para nuevos usos, utilizar las rutas de `hotel/`. Se conservan también el correo escolar y `intern_email_1.0.html` como histórico.
 
