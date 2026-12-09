@@ -46,7 +46,6 @@ I = {
  "guias": IMG + "guias-campo.jpg",
  "tabaiba": IMG + "tabaiba-dulce.jpg",
  "geologia": IMG + "guia-geologia.jpg",
- "mono": IMG + "monograma-gd.png",
 }
 FOTO_TABAIBA = "https://www.inaturalist.org/photos/131279577"
 INAT = "https://www.inaturalist.org/projects/san-blas-reserva-ambiental"
@@ -118,7 +117,6 @@ T = {
  baja_pre = "Si no quieren recibir más correos nuestros, respondan a este mensaje con la palabra",
  baja = "BAJA",
  creditos = "Foto de la tabaiba dulce: CC0, vía iNaturalist. Guías de campo con fotos de iNaturalist; autoría y licencia en cada guía.",
- gd_title = "Diseño: Gofio Design",
  txt_ver = "¿No ven bien este correo? Ábranlo en el navegador:",
  txt_guias = "Plantas", txt_vert = "Vertebrados", txt_ins = "Insectos", txt_otros = "Otros idiomas",
  txt_contacto = "Contacto",
@@ -188,7 +186,6 @@ T = {
  baja_pre = "If you no longer wish to receive our emails, reply to this message with the word",
  baja = "UNSUBSCRIBE",
  creditos = "Sweet tabaiba photo: CC0, via iNaturalist. Field guides use iNaturalist photos; author and licence in each guide.",
- gd_title = "Design: Gofio Design",
  txt_ver = "Can't see this email properly? Open it in your browser:",
  txt_guias = "Plants", txt_vert = "Vertebrates", txt_ins = "Insects", txt_otros = "Other languages",
  txt_contacto = "Contact",
@@ -233,7 +230,6 @@ def generar(lg):
      "correo": f"mailto:{MAIL}",
      "tel": "tel:+34922097040",
      "wa": "https://wa.me/34922097040",
-     "gd": "https://gofiodesign.eu/",
     }
     def mod_html(m):
         nombre, que, hor, dur, precio = m
@@ -419,9 +415,6 @@ def generar(lg):
       {t["lema"]}<br><br>
       {t["baja_pre"]} <a href="{h(L['baja'])}" style="color:{SUAVE};font-weight:bold;">{t["baja"]}</a>.<br>
       {t["creditos"]}
-    </td></tr>
-    <tr><td align="center" style="padding:16px 0 0;">
-      <a href="{L['gd']}" title="{t['gd_title']}"><img src="{I['mono']}" width="20" height="20" alt="Gofio Design" style="display:block;border:0;width:20px;height:20px;"></a>
     </td></tr>
   </table>
 
